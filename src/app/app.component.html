@@ -1,0 +1,13 @@
+
+<mat-toolbar color="primary">
+  <span>Task Manager</span>
+  <span class="spacer"></span>
+  <a mat-button routerLink="/tasks">Tasks</a>
+  <a mat-button color="accent" routerLink="/tasks/add">
+    <mat-icon>add</mat-icon>&nbsp;Add Task
+  </a>
+</mat-toolbar>
+
+<div class="container">
+  <router-outlet></router-outlet>
+</div>
